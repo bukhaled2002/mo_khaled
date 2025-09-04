@@ -20,9 +20,10 @@ export default function Skills() {
           <FadeIn
             key={index}
             direction="right"
+            className="min-h-70"
             delay={0.2 + index * 0.1} // stagger the animations
           >
-            <Card className="p-8 flex-col gap-4 min-h-70">
+            <Card className="p-8 flex-col gap-4 h-full">
               <skill.icon className="size-12 md:size-14" />
               <h4 className="text-3xl md:text-4xl font-semibold">
                 {skill.title}

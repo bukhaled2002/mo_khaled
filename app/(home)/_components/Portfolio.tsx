@@ -22,7 +22,7 @@ export default function Portfolio() {
             direction="right"
             delay={0.2 + index * 0.1} // optional staggered delay
           >
-            <Card className="relative w-100 h-100 overflow-hidden flex justify-end p-0">
+            <Card className="relative w-full h-100 overflow-hidden flex justify-end p-0">
               {/* Image */}
               <div className="relative h-full w-full">
                 <img
