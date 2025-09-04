@@ -8,11 +8,11 @@ export default function Skills() {
   return (
     <section className="py-20 px-10 max-w-8xl mx-auto">
       <SectionHeader
-        title={"Proccess"}
+        title={"Innovative"}
         align="start"
-        headTitle={"Your Journey to a Stunning Website"}
+        headTitle={"Skills That Bring Ideas to Life"}
         description={
-          "From the first conversation to the final launch, I follow a straightforward 3-step workflow that keeps projects transparent, collaborative, and results-driven."
+          "With a strong foundation in modern web technologies, I craft websites that are not only visually appealing but also responsive, secure, and optimized for performance. Whether it’s frontend design, backend logic, or full-stack solutions, I combine technical expertise with creativity to deliver results that meet your goals."
         }
       />
       <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mt-6">
