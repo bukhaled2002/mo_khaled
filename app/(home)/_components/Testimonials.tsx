@@ -35,14 +35,14 @@ const testimonials = [
 ];
 export default function Testimonials() {
   return (
-    <section className="py-20 px-10 max-w-8xl mx-auto flex flex-col md:flex-row">
+    <section className="py-20 px-10 max-w-8xl mx-auto flex flex-col lg:flex-row">
       <SectionHeader
         align="start"
         headTitle="What Clients Say"
         description="Feedback from people I’ve worked with — proving my commitment to quality, reliability, and long-term partnerships."
       />
-      <div className="h-[40rem] rounded-md flex flex-col antialiased items-center justify-center relative overflow-hidden mask-x-from-90% mask-x-to-100%">
-        <FadeIn delay={0.5} direction="right">
+      <div className="h-[30rem] rounded-md flex flex-col antialiased items-center justify-center relative overflow-hidden mask-x-from-90% mask-x-to-100%">
+        <FadeIn delay={0.4} direction="right">
           <InfiniteMovingCards
             items={testimonials}
             direction="right"

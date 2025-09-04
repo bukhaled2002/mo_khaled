@@ -203,19 +203,19 @@
   }
 
   h1 {
-    @apply font-sans font-normal text-h1 leading-[var(--leading-h1)];
+    @apply font-sans font-normal  leading-[var(--leading-h1)] text-[33px] lg:text-7xl;
   }
 
   h2 {
-    @apply font-sans font-normal text-h2 leading-[var(--leading-h2)];
+    @apply font-sans font-normal  leading-[var(--leading-h2)];
   }
 
   h4 {
-    @apply font-sans font-normal text-h4 leading-[var(--leading-h4)];
+    @apply font-sans font-normal  leading-[var(--leading-h4)];
   }
 
   p {
-    @apply font-sans font-normal text-body leading-[var(--leading-body)];
+    @apply font-sans font-normal text-[14px] md:text-[20px] leading-[var(--leading-body)];
   }
 
   .subtitle {

@@ -6,7 +6,7 @@ import SectionHeader from "./SectionHeader";
 
 export default function Portfolio() {
   return (
-    <section className="py-33 px-10">
+    <section className="py-20 px-10 max-w-8xl mx-auto">
       <SectionHeader
         title="Innovate"
         headTitle="Transforming Ideas into Digital Experiences"
@@ -15,34 +15,35 @@ export default function Portfolio() {
             websites to web apps, here are some highlights of what I’ve built.
        "
       />
-      <FadeIn direction="right" delay={0.5}>
-        <div className="flex gap-6 py-10 flex-row flex-wrap justify-center">
-          {projects.map((item, index) => (
-            <Card
-              key={index}
-              className="relative w-100 h-100 overflow-hidden flex justify-end p-0"
-            >
-              {/*image  */}
+      <div className="flex gap-6 py-10 flex-row flex-wrap justify-center">
+        {projects.map((item, index) => (
+          <FadeIn
+            key={index}
+            direction="right"
+            delay={0.2 + index * 0.1} // optional staggered delay
+          >
+            <Card className="relative w-100 h-100 overflow-hidden flex justify-end p-0">
+              {/* Image */}
               <div className="relative h-full w-full">
                 <img
                   src={item.image}
                   alt={item.title}
                   className="absolute inset-0 w-full h-full object-cover"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-card  to-transparent" />
+                <div className="absolute inset-0 bg-gradient-to-t from-card to-transparent" />
               </div>
-              {/* Gradient overlay */}
 
-              {/* text */}
-
-              <div className="relative z-10 p-4 text-white text-center">
-                <h1 className="text-2xl">{item.title}</h1>
-                <p className="text-[14px] mt-2">{item.description}</p>
+              {/* Text */}
+              <div className="relative z-10 p-6 text-white text-center">
+                <h1 className="text-3xl font-semibold">{item.title}</h1>
+                <p className="text-[14px] mt-2 text-muted-foreground max-w-[290px] mx-auto">
+                  {item.description}
+                </p>
               </div>
             </Card>
-          ))}
-        </div>
-      </FadeIn>
+          </FadeIn>
+        ))}
+      </div>
     </section>
   );
 }

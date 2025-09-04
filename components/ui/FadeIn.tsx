@@ -11,9 +11,15 @@ interface FadeInProps {
   children: ReactNode;
   delay?: number;
   direction?: Direction;
+  className?: string;
 }
 
-export function FadeIn({ children, delay = 0, direction = "up" }: FadeInProps) {
+export function FadeIn({
+  children,
+  delay = 0,
+  direction = "up",
+  className,
+}: FadeInProps) {
   const { ref, inView } = useInView({
     triggerOnce: true,
     threshold: 0.2,
@@ -39,6 +45,7 @@ export function FadeIn({ children, delay = 0, direction = "up" }: FadeInProps) {
 
   return (
     <motion.div
+      className={className}
       ref={ref}
       initial={getInitialPosition(direction)}
       animate={inView ? { opacity: 1, x: 0, y: 0 } : {}}

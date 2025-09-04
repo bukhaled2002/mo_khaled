@@ -25,12 +25,10 @@ export default function SectionHeader({
         <span>{title}</span>
       </FadeIn>
       <FadeIn direction="right" delay={0.2}>
-        <h1 className="max-w-[800px] text-5xl md:text-7xl">{headTitle}</h1>
+        <h1 className="max-w-[800px]">{headTitle}</h1>
       </FadeIn>
-      <FadeIn direction="right" delay={0.3}>
-        <p className="text-muted-foreground max-w-3xl text-lg md:text-xl">
-          {description}{" "}
-        </p>
+      <FadeIn direction="right" delay={0.2}>
+        <p className="text-muted-foreground max-w-3xl ">{description} </p>
       </FadeIn>
     </div>
   );
